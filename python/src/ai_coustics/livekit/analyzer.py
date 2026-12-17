@@ -140,7 +140,7 @@ class Collector(rtc.FrameProcessor[rtc.AudioFrame]):
             )
             if self._format != stream_format:
                 collector.initialize(
-                    aic_sdk.ProcessorConfig(
+                    aic_sdk.AudioConfig(
                         sample_rate=frame.sample_rate,
                         block_size=frame.samples_per_channel,
                         variable_block_size=False,

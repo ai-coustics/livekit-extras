@@ -37,7 +37,7 @@ class FakeCollector:
         self.blocks: list[np.ndarray] = []
         self.error: Exception | None = None
 
-    def initialize(self, config: aic_sdk.ProcessorConfig) -> None:
+    def initialize(self, config: aic_sdk.AudioConfig) -> None:
         self.inits.append((config.sample_rate, config.block_size, config.variable_block_size))
 
     def buffer(self, block: np.ndarray) -> None:

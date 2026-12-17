@@ -152,7 +152,7 @@ class VADProcessor(rtc.FrameProcessor[rtc.AudioFrame]):
             inference_block_size = self._model.get_optimal_block_size(frame.sample_rate)
             try:
                 native_vad.initialize(
-                    aic_sdk.ProcessorConfig(
+                    aic_sdk.AudioConfig(
                         sample_rate=frame.sample_rate,
                         block_size=inference_block_size,
                         variable_block_size=False,

@@ -8,10 +8,10 @@ Two independently built packages that are functional mirrors of each other:
 
 - `python/` — `ai-coustics-livekit-extras`, importable as `ai_coustics.livekit` (package under
   `python/src/ai_coustics/livekit/`; `ai_coustics` is a PEP 420 namespace with no `__init__.py`),
-  built on `aic-sdk` 3.4.
-- `node/` — `@ai-coustics/livekit-extras` (`node/src/`), built on `@ai-coustics/aic-sdk` 0.26.
+  built on `aic-sdk` 4.0.
+- `node/` — `@ai-coustics/livekit-extras` (`node/src/`), built on `@ai-coustics/aic-sdk` 0.27.
 
-Both SDK versions are built on ai-coustics core 0.26.0.
+Both SDK versions are built on ai-coustics core 0.27.0.
 
 Run all commands from inside `python/` or `node/`; there is no root-level build. The two packages
 are released in lockstep and must always carry the same version.
