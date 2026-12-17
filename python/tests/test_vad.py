@@ -80,7 +80,7 @@ class FakeVad:
         self,
         model: object,
         license_key: str,
-        config: aic_sdk.ProcessorConfig | None = None,
+        config: aic_sdk.AudioConfig | None = None,
     ) -> None:
         self.model = model
         self.license_key = license_key
@@ -88,7 +88,7 @@ class FakeVad:
         self.context = FakeVadContext()
         self.predictions: deque[tuple[float, bool] | None] = deque()
         self.blocks: list[np.ndarray] = []
-        self.initialized_configs: list[aic_sdk.ProcessorConfig] = []
+        self.initialized_configs: list[aic_sdk.AudioConfig] = []
         self.terminate_calls = 0
         self.initialize_error: Exception | None = None
         self.on_process: Callable[[], None] | None = None
@@ -99,7 +99,7 @@ class FakeVad:
     def get_context(self) -> FakeVadContext:
         return self.context
 
-    def initialize(self, config: aic_sdk.ProcessorConfig) -> None:
+    def initialize(self, config: aic_sdk.AudioConfig) -> None:
         self.config = config
         self.initialized_configs.append(config)
         if self.initialize_error is not None:

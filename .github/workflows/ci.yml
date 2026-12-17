@@ -53,7 +53,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/.cache/aic-sdk/models
-          key: aic-model-${{ runner.os }}-${{ env.AIC_INTEGRATION_VAD_MODEL_ID }}-${{ env.AIC_INTEGRATION_ANALYSIS_MODEL_ID }}
+          key: aic-model-v9-${{ runner.os }}-${{ env.AIC_INTEGRATION_VAD_MODEL_ID }}-${{ env.AIC_INTEGRATION_ANALYSIS_MODEL_ID }}
       - run: uv sync --dev
       - name: Require the SDK license
         env:
@@ -129,7 +129,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/.cache/aic-sdk/models
-          key: aic-model-${{ runner.os }}-${{ env.AIC_INTEGRATION_ANALYSIS_MODEL_ID }}-node
+          key: aic-model-v9-${{ runner.os }}-${{ env.AIC_INTEGRATION_ANALYSIS_MODEL_ID }}-node
       - run: npm ci
       - name: Require the SDK license
         env:
